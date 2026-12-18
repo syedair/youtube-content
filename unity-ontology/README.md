@@ -102,7 +102,7 @@ Sign in as `admin` and open **Snippets** to see it. The lines between `+++` at t
 Same model, same data, same questions.
 
 ```bash
-./chat.sh investigator with --verbose
+./chat.sh investigator with
 ./chat.sh cfo with
 ```
 
