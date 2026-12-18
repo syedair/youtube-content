@@ -13,7 +13,7 @@ This folder has the demo from the video: Larkfield Financial Group, a made-up US
 | Unity Catalog (Apache 2.0) | https://github.com/unitycatalog/unitycatalog |
 | Unity Ontology guide | https://github.com/unitycatalog/unitycatalog/blob/ontology/docs/usage/ontology.md |
 | My issues | [Mac demo script](https://github.com/unitycatalog/unitycatalog/issues/2648), [missing database files](https://github.com/unitycatalog/unitycatalog/issues/2649), [metric formulas in the MCP](https://github.com/unitycatalog/unitycatalog/issues/2650) |
-| My pull request | [Mac demo script](https://github.com/unitycatalog/unitycatalog/pull/2655) |
+| My pull requests | [Mac demo script](https://github.com/unitycatalog/unitycatalog/pull/2655), [missing database files](https://github.com/unitycatalog/unitycatalog/pull/2693) |
 
 ## 1. Install what you need
 
