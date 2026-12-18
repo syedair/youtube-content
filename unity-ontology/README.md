@@ -142,7 +142,13 @@ claude mcp add --transport http ontology \
   --header 'Authorization: Bearer ${UC_TOKEN}'
 ```
 
-Run `claude`, then type `/mcp` to check that it's connected. Claude Code reads `UC_TOKEN` each time it starts, so set it first. Tokens last 24 hours. After that, run `./start.sh` again for new ones.
+Check that it's connected:
+
+```bash
+claude mcp get ontology
+```
+
+You should see `✔ Connected`. Claude Code reads `UC_TOKEN` each time it starts, so set it first. Tokens last 24 hours. After that, run `./start.sh` again for new ones.
 
 This MCP finds meaning. It doesn't run queries. For that, `chat.sh` adds a small SQL tool on DuckDB ([`demo/sql_server.py`](./demo/sql_server.py)), which checks the same permissions.
 
