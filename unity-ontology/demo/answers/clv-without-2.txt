@@ -1,0 +1,10 @@
+Average 5-year customer lifetime value, as of the latest month (Nov 30, 2026), across 780,000 customers:
+
+| Model | Average CLV | Median |
+|---|---|---|
+| v3 | **$1,188** | $785 |
+| v2 | $2,084 | $1,378 |
+
+The two model versions disagree a lot. v2 is about 75% higher than v3. The table doesn't say which version is the official one. I'd use v3 because it's the newer version, but please confirm that with the model owners. Either way, the median is well below the average, so a few high-value customers pull the average up.
+
+I used the 5-year CLV (`clv_5y_cents`) and only the November snapshot. v3 only has Oct and Nov data, and v2 has Sep through Nov.

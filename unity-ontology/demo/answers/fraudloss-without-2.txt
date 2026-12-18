@@ -1,0 +1,6 @@
+Q3 2026 (Jul 1 – Sep 30) confirmed fraud loss was about **$1.52M gross**, or about **$0.96M net** after $553K recovered. This counts only confirmed cases where the customer is the victim, by loss date.
+
+- **Other roles:** Confirmed cases where the customer is a suspect or mule add $824K gross. Summing all confirmed rows gives $2.34M gross and $848K recovered. I left those out because they may be the same money seen from the other side of the transfer. I couldn't confirm that from the data, so the true figure could be higher than $1.52M.
+- **Open cases:** 334 open victim cases carry another $262K gross. The figure could rise if they're confirmed.
+- **Dismissed cases:** I excluded these.
+- **Recoveries:** These are amounts recovered so far, so net loss may still improve.

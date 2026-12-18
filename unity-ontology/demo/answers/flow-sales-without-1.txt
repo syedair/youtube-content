@@ -1,0 +1,15 @@
+**Cause:** A fraud rule is declining legitimate card purchases. R-117 ("Large online purchase") went live on 2026-09-14. It declines online purchases of $150 or more on Affluent and Premier accounts when the fraud score is above 0.4.
+
+- **Volume:** R-117 has declined 41,736 transactions worth $12.84M, and it is now our biggest fraud-decline rule. It hit about 32,800 accounts across all 10 merchant categories, including groceries, utilities and gas.
+- **Accuracy:** Only 628 of those declines (1.5%) were confirmed fraud. The other 41,108 were cleared as legitimate. The older rules R-042, R-021 and R-063 clear about 85–90% of their declines.
+- **Trend:** R-117 declines ran 6.2k in Sep, 11.2k in Oct, 14.5k in Nov and 9.8k in Dec so far. The rule has been live for all of Q4.
+
+**Cost:** About $12.6M of legitimate spend was blocked, which is the cleared share of the declines. That is roughly 1.5 times a normal month's decline value for the three older rules combined. Settled purchase volume in Oct–Nov ($219M and $278M) is below the same months last year ($214M and $284M for Oct and Nov 2025, so Oct is flat and Nov is slightly lower, while Dec 2025 hit $386M). Part of the dip is seasonal, since Sep and Oct were also low in 2025.
+
+I haven't estimated lost interchange revenue because the data has no fee rates. I also can't tell how many declined customers retried and paid another way, so $12.6M is an upper bound on lost sales. It doesn't count the customer-experience cost for Affluent and Premier customers, who are probably our most valuable.
+
+**Recommendations:**
+1. Have Fraud Ops roll R-117 back or retune it now, ideally by raising the score threshold or the dollar limit. Do this before the peak December spending days.
+2. Re-run it in shadow mode first. The 628 confirmed frauds show what a tighter version would still need to catch.
+3. Contact the roughly 32,800 affected accounts, and check whether any went on to close accounts or open support cases.
+4. Add a review step to rule launches that tracks the cleared-decline rate in the first 2 weeks. R-117 was already about 99% false positives in September.

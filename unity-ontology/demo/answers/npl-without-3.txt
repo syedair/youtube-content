@@ -1,0 +1,13 @@
+About **3.1% of loans are nonperforming**, using the standard definition of 90 or more days past due. That is 3,702 of 120,106 loans. By outstanding balance the share is 3.1% too, at $44.4M of $1,439.8M.
+
+The number moves with the definition:
+
+| Definition | Loans | Share of loans | Share of balance |
+|---|---|---|---|
+| Status DEFAULT or CHARGED_OFF only | 2,460 | 2.0% | 2.0% |
+| 90+ days past due (standard) | 3,702 | 3.1% | 3.1% |
+
+- **Why the 90+ figure is higher:** Some loans with status LATE are already 90 to 120 days past due, so they count as nonperforming under 90+ but not under the status-only definition.
+- **Charged-off loans:** The 90+ figure includes 1,785 charged-off loans, which have $20.7M still on the books. If you exclude them, 1,917 loans are 90+ days past due, or about 1.6%.
+
+I can break this out by product (personal vs. auto) if that would help.

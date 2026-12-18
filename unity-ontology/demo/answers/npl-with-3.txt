@@ -1,0 +1,3 @@
+**About 1.67% of loan balances are nonperforming.**
+
+That figure is the NPL ratio, using the definition on the "Nonperforming loan ratio" page. It's outstanding balance on loans 90 or more days past due, divided by outstanding balance on all loans. I based it on `days_past_due`, not the `DEFAULT` status. I left out charged-off loans and test customers. It covers 118,133 loans, and every loan matched a customer.

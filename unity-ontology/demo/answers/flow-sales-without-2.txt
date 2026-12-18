@@ -1,0 +1,13 @@
+**Why card sales are weak:** a fraud rule, R-117 ("Large online purchase"), is declining legitimate customers. It went live on 2026-09-14. It declines online purchases of $150 or more on Affluent and Premier accounts when the score is above 0.4.
+
+- **Volume:** R-117 has declined 41,736 transactions. That is about 12,000 a month and the largest single decline reason in Q4.
+- **Accuracy:** 41,108 of those (98.5%) were later cleared as not fraud. Only 628 were confirmed fraud. The older rules R-021, R-042 and R-063 are cleared about 85–90% of the time, so R-117 is much worse.
+- **Reach:** it hit 32,815 accounts, which are our higher-value customers. The declines span electronics, travel, groceries, utilities and other categories.
+- **Cost:** wrongly declined sales total **$12.6M**, about $3–4M a month in Oct–Dec. Confirmed fraud stopped is only about $0.25M. Settled purchase volume in Oct ($219M) was well below the Jul–Aug level (about $290M). I didn't isolate how much of that gap R-117 explains. Revenue lost is a fraction of the $12.6M, because I can't see interchange here and some customers will have retried or paid another way.
+
+**What to do:**
+1. Have Fraud Ops pause R-117 or tighten it right away. Raise the score threshold well above 0.4 and drop the $150 floor for all-category online spend. Alternatively, switch it to step-up verification such as an SMS or app prompt instead of a hard decline.
+2. Contact the affected Affluent and Premier customers, since many will have had a bad experience.
+3. Require a false-positive review before new fraud rules go live. R-117 reached 98.5% false positives without anyone flagging it.
+
+**Caveats:** I didn't check whether declined customers retried successfully. I also haven't measured churn or support-case impact.

@@ -1,0 +1,20 @@
+**What happened:** PAYMENT_SCAM cases went from about 90 a month to 508 for August losses. September was back to 80. Most August cases are "safe account" calls from someone posing as our fraud team, plus some online-contact scams.
+
+**Where the money went:**
+- 379 of the August victims sent money to just 23 Larkfield accounts, which looks like a mule network. The transfers are $918.7k in total and were made between Aug 3 and Aug 30.
+- Those 23 accounts sent about $854k within hours to one collector account, **LFG-201008880**. The mules used only 3 devices (8, 8 and 7 accounts each), so a few people are likely running them.
+- LFG-201008880 wired **$828.8k to Norvania** in 28 wires from Aug 3 to Aug 30. Norvania is rated HIGH in `country_risk`. That is the amount that left the country.
+- I only checked the first hop past the mules. Any later hops that stayed inside Larkfield weren't traced.
+
+**Our own handling:**
+- Of the 379 victim cases, $297k (about a third) was **dismissed** with the note "customer approved the payment themselves." Another $104k is still open.
+- Only $368k of the $919k has been recovered.
+- 57 mule RAPID_MOVEMENT alerts (19 accounts) were closed as false positives with the note "amount under the review limit." Seven wire alerts on the collector were closed after the customer said the wire was "for family," with no check on where the money came from. 14 HIGH_RISK_COUNTRY alerts on the collector are still pending.
+
+**What to do:**
+1. Restrict the 23 mule accounts and LFG-201008880 now. Freeze them and report to law enforcement, and use the wire records to attempt recall of the Norvania wires.
+2. Reopen the 57 mule false-positive alerts and the 7 collector alerts. Escalate the 14 pending ones.
+3. Review the dismissed scam cases again. Authorised-push-payment victims who were pressured shouldn't be closed as "customer approved it." Also add a rule for many payments into one new account from many senders, and check the "under the review limit" cutoff.
+4. Insurance: 39 open claims meet the special-investigations referral rule (confirmed SUS/MUL customers, confirmed links, no test records). They are for the whole bank, not just this ring. The mule account holders have no fraud cases of their own, so first open cases on them and then run the referral check. Victims must not be referred.
+
+I can list the account IDs, alert IDs and claim IDs if you want them.

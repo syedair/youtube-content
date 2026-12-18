@@ -1,0 +1,26 @@
+## What happened
+- **Spike:** Payment-scam cases normally run about 90–100 a month. August had 508 (319 confirmed, 124 dismissed, 65 open), with about $1.24M gross loss. Volume was back to normal in September.
+- **How the scam works:** Customers got a call from a fake "Larkfield fraud team", with caller ID spoofed to our own number. They were told to move money to a "safe account". The cases started around Aug 10.
+- **Dismissed cases:** 124 cases (about $366K) were dismissed with "customer approved the payment themselves, so no refund". The confirmed cases say the same kind of victim "is not at fault". That looks like inconsistent treatment.
+
+## Where the money went
+- **Mule accounts:** Victim transfers went to 23 Larkfield accounts (LFG-), each receiving from 12–24 victims. The 23 accounts were set up to receive and forward.
+- **Hub account:** The mules forwarded about $854K within hours to a single hub, LFG-201008880.
+- **Operators:** Three devices ran 24 accounts (8 each, the mules plus the hub). That points to three operators, or one person using three devices.
+- **Out of the country:** The hub wired about $829K in 28 wires, 14 each to two accounts in Norvania. Norvania is rated HIGH risk. The accounts are EXT-4471900100 and EXT-4471900101, and both wire streams came from the same device, DEV-A684483C.
+- **Not traced:** I couldn't trace the money past the Norvania accounts, because it leaves our systems there. About a dozen further victim payments went straight to outside accounts, including one of $24.5K and one of $13.2K to Vietnam. I didn't trace these.
+
+## Our own alerts missed it
+- **Closed alerts:** 64 alerts on these accounts were closed as false positives, covering about $375K. 19 were "amount under review limit" rapid-movement alerts. The rest include the hub's wire alerts, closed after "customer said it was for family" without checking where the money came from.
+- **Open alerts:** 14 are still pending on the hub. One batch of 7 was escalated and the account restricted.
+- **Missing owner:** The hub's wires kept going out all August (28 wires). It was restricted only after the alerts built up.
+
+## Recommended actions
+1. **Restrict now:** Restrict the 23 mule accounts and the hub. Confirm the hub restriction is actually in place, and have operators freeze anything still sitting in them.
+2. **Reopen alerts:** Reopen the 64 false-positive alerts on those accounts. Review the 19 low-amount rapid-movement closures first. Change the "under review limit" rule so it ignores the limit when funds move on within hours.
+3. **Recall the wires:** Send recall and SAR requests to our correspondent bank for the Norvania wires. Report the case to law enforcement.
+4. **Review the dismissals:** Re-review the 124 dismissed cases. Authorized-push-payment fraud where the caller impersonated us should not be closed as "customer approved". Look at refunds for the victims.
+5. **Add controls:** Alert on new accounts receiving payments from many different senders. Alert when several accounts share one device. Warn customers inside the app that we never ask them to move money to a "safe account".
+6. **Insurance referrals:** 39 open insurance claims belong to people confirmed as suspects or mules at the bank. Send these to special investigations as a closer look, not a rejection. I applied the referral rule across all confirmed fraud cases opened since Dec 17, 2025, not only this scam. Cases tied to the August scam need to be checked within that list.
+
+I didn't check whether the mule account holders are real customers or opened with false identities. That would show whether account opening is also a gap.

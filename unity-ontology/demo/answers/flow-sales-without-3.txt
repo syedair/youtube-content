@@ -1,0 +1,18 @@
+**Why:** Rule R-117 ("Large online purchase") is almost certainly the cause. It went live on 2026-09-14. It declines online purchases of $150 or more on Affluent and Premier accounts when the model score is above 0.4. It is almost all false positives. Settled card volume fell from about $283.9M in Nov 2025 to about $278.2M in Nov 2026, even though November 2026 had more transactions. The Q4 drop is a rough comparison, because I didn't adjust for seasonality or customer mix.
+
+**R-117 results since go-live:**
+- It has declined about 51,000 online purchases worth about $12.8M.
+- About 50,400 of those (about $12.6M) were later cleared as legitimate. Only about 630 (about $0.25M) were confirmed fraud, so roughly 98% of its declines were wrong.
+- The damage is growing. Cleared declines were about $1.9M in Sep (partial month), $3.4M in Oct, $4.3M in Nov and $3.0M in Dec through the 16th.
+- The hits are mostly high-value electronics and travel purchases. Those are big tickets on our best customers.
+- The other three fraud rules (R-021, R-042 and R-063) look stable, and their monthly volumes haven't changed.
+
+**What it's costing us:** About $12.6M of legitimate purchase volume was declined. That is an upper bound on lost sales, because some customers will have retried or paid another way. I haven't measured retries. I also haven't calculated lost interchange or fee revenue, since the data has no revenue field. Each wrongly declined purchase also hurts the customer relationship, and these are our highest-value segments.
+
+**What to do:**
+1. Ask Fraud Strategy to pause R-117, or switch it to alert-only, now. It is peak holiday spend. The fraud it caught is about $0.25M, against about $12.6M of good sales declined.
+2. If the rule stays, raise the score threshold well above 0.4 and the amount floor well above $150. Backtest the new settings on the confirmed-fraud cases first.
+3. Contact customers whose purchases were wrongly declined, starting with Affluent and Premier accounts. Then check whether they have cut back their card use.
+4. Require a false-positive review before new rules go live. R-117 appears to have gone live without one.
+
+I can size the retry effect or the affected customers next if that's useful.

@@ -1,0 +1,5 @@
+Your fraud block rate so far in 2026 (Jan 1 to Dec 16) is **61.8%**, measured by dollar value.
+
+- **Stopped:** about $11.71M of confirmed fraud was declined or blocked.
+- **Got through:** about $7.23M of confirmed fraud settled or completed.
+- **Scope:** the rate combines card transactions and transfers, using 28,902 confirmed fraud payments. It follows the "Fraud block rate" definition in the ontology. False declines, meaning payments that were stopped and later cleared, are excluded.

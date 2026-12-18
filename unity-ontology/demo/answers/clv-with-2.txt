@@ -1,0 +1,5 @@
+Our average customer lifetime value is **about $1,310**. That is the expected profit per customer over the next five years.
+
+- **Who's included:** 509,692 active customers. Active means a customer-initiated settled card purchase or ATM withdrawal in the 90 days ending Dec 16, or an insurance policy in force. Each person counts once, matched through confirmed party links. Test records are excluded.
+- **Model:** I used `clv_5y_cents` from model v3 for the latest month, 2026-11-30. I skipped v2 because it runs about 75% too high.
+- **Judgment call:** I counted only `PURCHASE` and `ATM` as bank activity. Fees and interest are bank-initiated, so they don't qualify.

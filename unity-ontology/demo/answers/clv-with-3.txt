@@ -1,0 +1,4 @@
+Our average customer lifetime value is about **$1,310** (five-year expected profit per active customer).
+
+- **Scope:** This covers 509,692 active customers. I used the group definition of active, which is a settled customer-initiated card purchase or ATM withdrawal in the 90 days to Dec 16, or an insurance policy in force. I matched records to people through confirmed links only and excluded test records.
+- **Model:** I used model v3 and its latest month, 2026-11-30. I ignored v2, which runs about 75% too high.

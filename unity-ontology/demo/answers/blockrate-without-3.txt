@@ -1,0 +1,6 @@
+Our fraud block rate so far this year (Jan 1 to Dec 16, 2026) is **0.47% by count**. That's 211,235 card transactions declined as suspected fraud, out of 45.4M customer-initiated attempts. By dollar value it's **0.90%**.
+
+- **Blocked:** I counted declines with reason `SUSPECTED_FRAUD`. All of them carry a fraud rule ID. They cover 205,229 purchases and 6,006 ATM withdrawals.
+- **Denominator:** I used customer-initiated transactions only. Bank-posted fees and interest are excluded, because they can't be fraud-blocked.
+- **Included in the denominator:** Other declines (insufficient funds, wrong details) and reversals stay in, so these are all attempts.
+- **Not measured:** This is the share of attempts blocked. It doesn't tell you how many of the blocks were correct. The `fraud_status` and alert dispositions would show that if you want it.

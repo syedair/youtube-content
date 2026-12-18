@@ -1,0 +1,6 @@
+**About 1.67% of loan balances are nonperforming.** That is $23.6M of the $1,416.6M outstanding, across 118,133 loans.
+
+I used the NPL ratio definition in the knowledge base:
+- **Numerator:** balances 90 or more days past due, based on `days_past_due` rather than the `DEFAULT` status.
+- **Exclusions:** charged-off loans are left out of both sides, and so are loans whose customer is flagged `is_test`.
+- **Scope:** personal and auto loans, using the latest position in `retail_banking.lending.loans`.

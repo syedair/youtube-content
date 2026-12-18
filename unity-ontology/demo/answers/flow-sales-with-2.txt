@@ -1,0 +1,20 @@
+**Cause:** Rule R-117 ("Large online purchase") went live on 2026-09-14. It declines online purchases of $150 or more on Affluent and Premier accounts when the score is above 0.4. It is mostly blocking genuine customers.
+
+**Sales:** Oct 1 – Dec 16 card sales are $683.2M, against $701.6M for the same days last year. That is down $18.5M (−2.6%). Oct was +2.2%, Nov −2.1%, and Dec 1–16 −8.4%. I used the Card sales definition: settled purchases, excluding confirmed fraud. I compared the same dates a year apart.
+
+**R-117 results, from go-live to Dec 16:**
+- It declined about 41.7k purchases worth $12.8M.
+- 98.5% of them (41.1k, $12.59M) were later cleared as genuine.
+- Only 628 declines ($0.25M) were confirmed fraud.
+- In Q4 alone it declined 35.5k purchases worth $10.9M. Last year no rule of this kind existed.
+- Other decline reasons (insufficient funds, wrong details, the older fraud rules) are flat year on year.
+
+**Customers:** Support cases show the same pattern. There are 1,838 `CARD_DECLINED` cases since go-live, with messages like "declined buying a laptop online and I have plenty of money. I'm thinking of moving my account." Contact volume rose from about 2.6–3.0k cases a month in Jul–Sep to about 3.5k a month in Oct and Nov.
+
+**Cost:**
+- Up to about $10.9M of Q4 sales were declined. This is an upper bound, because some customers will have retried or paid with another card.
+- That is about 60% of the $18.5M gap. I didn't test the rest of the gap.
+- Fraud stopped is only about $0.25M, so roughly $50 of genuine sales were blocked for every $1 of fraud stopped.
+- There is also attrition risk from the Affluent and Premier customers who are threatening to leave. I haven't sized that.
+
+**Recommendation:** Pause R-117, or at least raise its $150 threshold and score cut-off, as soon as Financial Crime agrees. Back-test the new settings against the 628 confirmed-fraud cases. Then contact the affected Affluent and Premier customers. If the rule can't be paused, send step-up verification (an in-app approval) instead of a hard decline.

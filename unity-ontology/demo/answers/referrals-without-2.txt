@@ -1,0 +1,11 @@
+**39 open claims** should be referred to SIU. They have **$278,742.76** in case reserves, which is the adjusters' estimate still to pay.
+
+**How I picked them:**
+- I counted open claims whose policyholder is a confirmed match to a bank customer. The match uses `CONFIRMED` links in `party_links` only.
+- The bank customer had to be a suspect (`SUS`) or money mule (`MUL`) on a `CONFIRMED` fraud case.
+- I left out victims, dismissed or still-open cases, `POSSIBLE` matches and test policyholders.
+- I counted each claim once, even where a person appears in more than one case.
+
+**Judgment calls:**
+- The 39 claims are not all one group. The same people also have 12 open claims tied to still-open fraud cases as suspects or mules. Those are worth watching and could be added once the cases resolve.
+- I didn't check whether each claim relates to the fraud itself. The 39 are the claims of people confirmed as fraud suspects or mules at the bank. That is a screening list, not proof that each claim is fraudulent.

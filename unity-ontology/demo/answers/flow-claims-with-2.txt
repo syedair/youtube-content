@@ -1,0 +1,20 @@
+Yes. One pattern in the adjuster notes needs attention, and the biggest open claims by dollar amount need a look too. I couldn't run the formal SIU referral check.
+
+**Redline Collision in Houston**
+- Redline is named in 34 open auto claims, with about $66K paid and $261K still reserved. Every other shop has about 950–1,000 claims, so this is a small share of volume.
+- Redline claims come from many cities, including Seattle, New York, Kansas City and Portland. That fits the SOP warning sign of a repair shop far from the crash.
+- 13 of the 34 also carry other warning signs in the notes: "No police report", "Customer pushed for a fast cash settlement", "Policy was new when this happened" or "Other driver could not be reached".
+- Examples:
+  - 400026782: Seattle crash, no police report, customer pushed for fast cash, $21K reserve.
+  - 400014010: crash 19 days into the policy, $26K reserve.
+  - 400002980: Kansas City, other driver unreachable, $13K reserve.
+- The SOP says warning signs are a reason to check, not proof. I'd send the Redline cluster to SIU for review.
+
+**Largest open claims by dollar amount**
+- 400035755 (Atlanta): crash 9 days after the policy started. About $89.7K estimate, $78K reserve, and liability is still under review.
+- 400005187 (Philadelphia): parked car, no witness. $77.8K estimate, $64K reserve.
+- 400000381 (Dallas): $74K estimate, $45K reserve.
+- 400003567 (Chicago): $71.6K estimate, $49K reserve.
+- Both of the largest claims use Precision Collision Center. That shop is high-volume like the others, so the early crash date is the stronger concern on 400035755.
+
+**Not done:** The SIU referral rule requires a confirmed fraud case, as suspect or mule, for a policyholder whose bank and insurance records are linked. I can't read the bank fraud-case table, so I couldn't run that check. Someone with access should run it against the open auto claims.

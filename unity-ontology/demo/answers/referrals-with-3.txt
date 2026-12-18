@@ -1,0 +1,12 @@
+I ran the query for the special investigations referral rule, and it returned a result.
+
+**39 open insurance claims should be referred, with $278,742.76 in case reserves.**
+
+A claim is counted if it meets all of these:
+- The claim is `OPEN`.
+- The policyholder and the bank customer are the same person, through `CONFIRMED` links in `party_links` on both sides.
+- That customer has a `CONFIRMED` fraud case opened on or after 2025-12-17, with `customer_role` of `SUS` or `MUL`.
+
+I left out test records and fraud victims (`VIC`). The reserve is the adjuster's `case_reserve_cents`, which is the estimate still to pay. It doesn't include amounts already paid.
+
+Under the confidentiality SOP, special investigators should get only the claim number and a referral reason.

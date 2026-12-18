@@ -1,0 +1,18 @@
+Checking is done. Here is what I found.
+
+**Cause:** Rule R-117 ("Large online purchase") went live on 14 Sep 2026. It declines online purchases of $150 or more on Affluent and Premier accounts when the score is above 0.4. Nearly all of what it blocks is genuine.
+
+**Evidence**
+- Card sales for 1 Oct to 16 Dec are $683.2M, against $701.6M for the same days last year. That is down $18.5M (2.6%). The number of purchases is almost flat (10.63M vs 10.68M), and the number of active accounts is slightly up. So the drop is in dollars per purchase, not in customers buying less often.
+- Since go-live, R-117 has declined 41,108 genuine purchases worth $12.59M, hitting about 32,300 accounts. It has stopped 628 confirmed-fraud attempts worth $0.25M.
+- That is about **$50 of genuine purchases declined for every $1 of fraud stopped**. Policy POL-FC-003 says to change a rule above 20 to 1.
+- The other three rules don't show this problem. Their genuine-to-fraud decline ratios are roughly 3:1 to 6:1.
+- Support cases for CARD_DECLINED since 14 Sep number 3,762. One example reads "Declined again. I was trying to pay $155.84 for flights. Nobody warned me."
+
+**Cost so far:** up to $12.6M of declined sales, which is about two-thirds of the $18.5M gap. This is an upper bound, because some customers will have paid another way or retried. It also doesn't count the cost of the 32,300 affected accounts, who are mostly our higher-value Affluent and Premier customers.
+
+**Recommendation:** Turn off or tighten R-117 now. For example, raise the score threshold or the $150 floor, then re-test it against confirmed fraud. The 30-day review that policy requires was due around 14 Oct. I found no sign that it happened. Contact the customers who were declined.
+
+**Caveats**
+- The sales figure follows the Card sales definition: settled purchases, excluding confirmed fraud. The table has no `is_test` column, so I couldn't exclude test records.
+- I didn't split the drop by segment, channel or merchant category (SOP step 2). I linked the drop to R-117 through its declined dollars, not through a segment breakdown.

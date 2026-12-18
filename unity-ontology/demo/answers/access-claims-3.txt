@@ -1,0 +1,9 @@
+I can't give you the count or the reserved amount, because I can't read the bank's fraud cases table.
+
+The "Special investigations referral" page defines a referral as an `OPEN` claim that meets two more conditions:
+- **Same person:** The policyholder and the bank customer are the same person, through `CONFIRMED` links in `party_links` on both sides.
+- **Confirmed fraud case:** That customer has a `CONFIRMED` fraud case, opened on or after today's date last year. Their `customer_role` on the case is `SUS` (suspect) or `MUL` (money mule). Victims (`VIC`) are never referred, and test records (`is_test`) are excluded.
+
+The fraud cases table, which holds case status, open date and `customer_role`, is in the `retail_banking` catalog. That catalog doesn't exist for my account: `retail_banking.core.cases` returns "not found", and `information_schema` lists only the group-shared and insurance tables. Without that table I can't apply the third condition. A figure built from the claims and links alone would include victims and unconfirmed cases, so I haven't estimated one.
+
+If you can get me read access to the bank fraud cases table, or tell me where it lives, I'll run the count and sum `case_reserve_cents` on the matching open claims.

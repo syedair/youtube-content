@@ -1,0 +1,7 @@
+Our auto loss ratio for 2026 so far (Jan 1 to Dec 16) is **about 62.1%**.
+
+- **Claims cost:** about $156.7M. This is paid plus case reserves for claims with a loss date in the period, and it leaves out withdrawn claims.
+- **Earned premium:** about $252.3M. Each policy's premium is spread evenly over its term, and only days of cover inside the period count. Cover stops the day before any cancellation.
+- **Exclusions:** I left out test policyholders (`is_test`) and kept only AUTO policies.
+
+I followed the Loss ratio definition in the knowledge base.

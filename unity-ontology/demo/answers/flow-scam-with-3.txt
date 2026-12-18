@@ -1,0 +1,22 @@
+**What happened:** PAYMENT_SCAM cases jumped to 508 in August (loss $1.24M), against about 90 a month before and after. All 508 customers are victims, and September fell back to 80. The scam was a call spoofing our own fraud-team number. Victims were told to move money to a "safe account". The activity ran 3–30 Aug.
+
+**Where the money went**
+- **Direct to other banks:** $319K went straight to external accounts.
+- **Our mule accounts:** $919K went to 23 Larkfield accounts. Their customers all have mule cases: 13 are confirmed and 10 are still open.
+- **The hub:** The mules sent their money on, mostly within hours, to a single account, LFG-201008880 (customer 10197087, a confirmed mule). About 380 instant transfers came from just 3 devices. Our data holds about $861K of onward transfers from the mule accounts.
+- **Out of the country:** The hub then sent 28 wires, totalling about $829K, to two external accounts in Norvania, which is rated HIGH risk (EXT-4471900100 and EXT-4471900101). Both wire streams came from one device, DEV-A684483C, between 3 and 30 Aug.
+- **Recovery:** I didn't total recoveries. One sampled case shows $669 recovered of $713.
+
+**Missed alerts:** AML alerts fired on these accounts and many were closed as false positives.
+- **Mule accounts:** 20 of the 23 have false-positive alerts. Examples are "amount under the review limit" and "wire was for family". One account, 201078340, has 8.
+- **Hub:** It has 7 false-positive closures and 14 pending high-risk-country alerts.
+
+**What we should do**
+1. Restrict LFG-201008880 and all 23 mule accounts now. Don't tell the customers (SOP-FC-012).
+2. Reopen the false-positive alerts on those accounts, and clear the 14 pending hub alerts first.
+3. Send a recall request and file a SAR for the Norvania wires, about $829K. Also contact the receiving banks for the $319K that went direct to external accounts.
+4. Refer three open insurance claims to special investigations, passing only the claim number and the reason: 400000559, 400019239 and 400031310. Each belongs to a confirmed mule linked through confirmed party links. Don't refer any victim's claim.
+5. Add monitoring for rapid in-and-out movement. Also add a rule to hold instant transfers that go to accounts that quickly forward the money on. Add customer messaging that we never ask anyone to move money to a "safe account".
+6. Review the 124 dismissed cases. Their finding was "customer approved it themselves", but the narrative reads as the same spoofed-call scam. These customers may be owed a refund.
+
+The mule-account list and the alert IDs are quick to produce if you want them.

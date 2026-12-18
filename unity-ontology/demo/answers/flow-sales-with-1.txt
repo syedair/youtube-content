@@ -1,0 +1,15 @@
+**Cause:** the new fraud rule R-117 is declining genuine online purchases. It went live on 2026-09-14 and declines online purchases of $150 or more on Affluent and Premier accounts when the score is above 0.4.
+
+**Evidence**
+- **Sales:** card sales for Oct 1–Dec 16 are $683.2M. The same days in 2025 were $701.6M, so sales are down $18.5M (-2.6%). Settled purchases excluding confirmed fraud, as the Card sales definition says.
+- **Other declines:** declines for insufficient funds and wrong details are flat on last year. The older rules R-021, R-042 and R-063 are also flat on genuine declines, at about $0.83–0.84M each.
+- **R-117 this quarter:** it declined 34,957 genuine (cleared) purchases worth $10.7M. It stopped only $0.22M of confirmed fraud.
+- **R-117 since go-live:** it has declined $12.6M of genuine purchases and stopped $0.25M of fraud, about 50 to 1. Policy says a rule must be changed above 20 to 1.
+
+**Cost**
+- **This quarter:** about $10.7M of genuine sales declined. Some customers will have paid another way or retried, which is likely why the net drop is $18.5M and not larger.
+- **Since go-live:** about $12.6M of genuine sales declined, against $0.25M of fraud prevented.
+
+**Recommendation:** change R-117 now. Raise the score threshold or the amount floor, or add a step-up check such as a one-time code instead of a hard decline. Re-measure the genuine-to-fraud ratio after the change, and keep it under 20 to 1.
+
+**Not checked:** I didn't split sales by segment or customer count. My support-case query returned no rows, so I haven't confirmed customer complaints about declines.

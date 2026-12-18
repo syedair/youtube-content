@@ -1,0 +1,6 @@
+Net fraud loss for last quarter (Q3 2026, Jul 1 – Sep 30) was **about $962,700**.
+
+- Gross loss was $1,515,209, and $552,481 of it was recovered.
+- That covers 1,707 confirmed cases where the customer was the victim.
+- I followed the "Net fraud loss" definition. It uses `loss_date` to pick the period and excludes test customers. First-party fraud and mule cases are left out because they're reported elsewhere.
+- Recoveries are "recovered so far", so the net figure could shrink as more money comes back.

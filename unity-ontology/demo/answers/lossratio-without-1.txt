@@ -1,0 +1,7 @@
+Auto loss ratio for 2026 so far (Jan 1 – Dec 16) is **about 62.1%**.
+
+- **Earned premium:** about $252.8M. I prorated each auto policy's annual premium by the days it was in force this year, and I stopped counting at cancellation.
+- **Incurred losses:** about $156.9M. This is paid plus open case reserves on claims with a 2026 loss date. I left out withdrawn claims.
+- **Paid-only loss ratio:** about 44.8% ($113.3M paid).
+
+Incurred losses don't include IBNR (incurred but not reported), so the ultimate loss ratio will probably come out higher. Late-reported claims for recent loss dates are the main reason.
