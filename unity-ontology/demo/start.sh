@@ -6,7 +6,10 @@ source ./env.sh
 docker compose down --volumes
 rm -rf "$UC_DEMO_DATA_DIR"
 mkdir -p "$LAKE"
-[ -d staging/financial_crime.fraud.cases ] || ./run.sh generate.py
+if [ ! -d staging/financial_crime.fraud.cases ]; then
+  echo "Making the data. This takes a minute or two."
+  ./run.sh generate.py
+fi
 docker compose up -d --wait
 UC_TOKEN="$(docker compose exec -T server bin/uc-admin-token)"
 export UC_TOKEN
