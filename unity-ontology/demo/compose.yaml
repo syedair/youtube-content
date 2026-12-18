@@ -1,0 +1,66 @@
+# Unity Catalog with the ontology, its new web app, and logins on. H2 is the built-in database, so nothing else to set up.
+# Builds from the ontology branch on GitHub, at the commit used in the video. Set UC_REPO to build from a local clone.
+name: larkfield
+
+services:
+  server:
+    image: larkfield-server
+    # Keep the demo light on a laptop.
+    cpus: 2
+    mem_limit: 2g
+    build:
+      context: ${UC_REPO:-https://github.com/unitycatalog/unitycatalog.git#b71d00c6a4ce56a24d05c8c3d056de25d1f749cf}
+    environment:
+      UC_SERVER_AUTHORIZATION: enable
+    ports:
+      - "127.0.0.1:${UC_PORT:-8080}:8080"
+    volumes:
+      - uc_conf:/home/unitycatalog/etc/conf
+      - uc_db:/home/unitycatalog/etc/db
+      # Same path inside and outside, so a table's location works for the server and for DuckDB on your computer.
+      - ${LAKE:?run ./start.sh}:${LAKE}
+      # Makes login tokens for the demo users. For a demo on your own computer only.
+      - ./DevToken.java:/home/unitycatalog/DevToken.java:ro
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8080"]
+      interval: 3s
+      retries: 40
+    stop_grace_period: 20s
+    init: true
+
+  bridge:
+    image: larkfield-bridge
+    cpus: 1
+    mem_limit: 256m
+    build:
+      context: ${UC_REPO:-https://github.com/unitycatalog/unitycatalog.git#b71d00c6a4ce56a24d05c8c3d056de25d1f749cf}${UC_REPO:+/}${UC_UI_DIR:-:ui-new}
+      dockerfile: server/Dockerfile
+      secrets: [cargo_config]
+    environment:
+      UC_SERVER: http://server:8080
+      UI_AUTH_ENABLED: "true"
+    depends_on:
+      server: { condition: service_healthy }
+    expose: ["8081"]
+    init: true
+
+  web:
+    image: larkfield-web
+    cpus: 1
+    mem_limit: 256m
+    build:
+      context: ${UC_REPO:-https://github.com/unitycatalog/unitycatalog.git#b71d00c6a4ce56a24d05c8c3d056de25d1f749cf}${UC_REPO:+/}${UC_UI_DIR:-:ui-new}
+      dockerfile: web/Dockerfile
+    ports:
+      - "127.0.0.1:${UI_PORT:-5173}:8080"
+    depends_on:
+      bridge: { condition: service_healthy }
+    init: true
+
+volumes:
+  uc_conf:
+  uc_db:
+
+secrets:
+  cargo_config:
+    file: /dev/null

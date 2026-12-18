@@ -1,0 +1,8 @@
+**39 open insurance claims should be referred, with $278,742.76 reserved on them.**
+
+- **Basis:** These are open claims on policies held by people who are suspects or mules in a confirmed bank fraud case. I matched policyholders to bank customers only through CONFIRMED party links (score 0.95 or higher). I left out victims, open and dismissed cases, and the 36,280 POSSIBLE matches.
+- **Mule accounts:** 20 claims, $161,788.98 reserved.
+- **First-party fraud suspects:** 19 claims, $116,953.78 reserved.
+- **Counting:** No claim is counted twice.
+- **Assumption:** I counted mules as well as first-party suspects, because they knowingly moved money for others. If you want first-party suspects only, the figure is 19 claims and $116,953.78.
+- **Not checked:** I didn't compare claim dates with the dates of the fraud.

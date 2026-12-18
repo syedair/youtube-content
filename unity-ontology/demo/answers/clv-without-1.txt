@@ -1,0 +1,10 @@
+Average 5-year customer lifetime value, as of the November 2026 month-end, covering 780,000 customers:
+
+- **Model v3: about $1,188** (median $785). This is the newer model, so I'd use it.
+- **Model v2: about $2,084** (median $1,378).
+
+The two versions differ by roughly 75%. I don't know which one the business treats as official, so confirm that before you quote a single number.
+
+- **Averages vs. medians:** The averages sit well above the medians, so a minority of high-value customers pulls them up.
+- **Negative values:** Some customers have negative CLV. The lowest is about -$27K under v3 and -$48K under v2. I included them in the averages.
+- **Time span:** v2 has data from September to November 2026. v3 starts in October 2026.

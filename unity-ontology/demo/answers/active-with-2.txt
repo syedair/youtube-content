@@ -1,0 +1,7 @@
+We have **509,692 active customers** as of Dec 16, 2026, the last day of data. This uses the group "Active customer" definition and counts each person once.
+
+- **Bank:** 319,867 people made a settled customer-initiated card purchase or ATM withdrawal in the 90 days from Sep 18 to Dec 16.
+- **Insurance:** 241,405 people hold a policy that has started, hasn't ended and hasn't been cancelled.
+- The two groups overlap, which is why the total is less than the sum of the two.
+
+I matched bank and insurance records to people using `CONFIRMED` links only, and I excluded test records. I did not use `customers.status`, because the definition says not to.

@@ -1,0 +1,82 @@
+active customers (naive: status = ACTIVE at the bank, plus all policyholders)
+┌─────────┬────────────────────┐
+│ correct │ bank_status_active │
+│  int64  │       int64        │
+├─────────┼────────────────────┤
+│  509692 │             528367 │
+└─────────┴────────────────────┘
+
+net fraud loss Q3 2026, $ (naive: every case, gross)
+┌──────────┬───────────┬─────────────────────────┐
+│ correct  │ all_gross │ confirmed_net_all_roles │
+│  double  │  double   │         double          │
+├──────────┼───────────┼─────────────────────────┤
+│ 962728.0 │ 3848405.0 │               1491041.0 │
+└──────────┴───────────┴─────────────────────────┘
+
+auto loss ratio 2026 to date, % (naive: paid over premium sold)
+┌─────────┬────────┐
+│ correct │ naive  │
+│ double  │ double │
+├─────────┼────────┤
+│    62.1 │   33.3 │
+└─────────┴────────┘
+
+nonperforming loans, % (naive: DEFAULT status by count)
+┌─────────┬──────────────────┬────────────────┐
+│ correct │ with_charged_off │ default_status │
+│ double  │      double      │     double     │
+├─────────┼──────────────────┼────────────────┤
+│    1.67 │             3.08 │           0.56 │
+└─────────┴──────────────────┴────────────────┘
+
+average lifetime value, $ (naive: all rows)
+┌─────────┬──────────┬──────────┐
+│ correct │ everyone │ all_rows │
+│ double  │  double  │  double  │
+├─────────┼──────────┼──────────┤
+│  1310.0 │   1188.0 │   1636.0 │
+└─────────┴──────────┴──────────┘
+
+fraud block rate 2026 to date, %
+┌─────────┐
+│ correct │
+│ double  │
+├─────────┤
+│    61.8 │
+└─────────┘
+
+special investigations referrals
+┌─────────┬──────────┬────────────────────────────┬────────────┐
+│ correct │ reserve  │ victims_flagged_by_mistake │ at_redline │
+│  int64  │  double  │           int64            │   int64    │
+├─────────┼──────────┼────────────────────────────┼────────────┤
+│      39 │ 278743.0 │                         54 │         17 │
+└─────────┴──────────┴────────────────────────────┴────────────┘
+
+R-117: genuine purchases declined vs fraud stopped, $
+┌────────────┬──────────┬────────┐
+│  genuine   │  fraud   │ ratio  │
+│   double   │  double  │ double │
+├────────────┼──────────┼────────┤
+│ 12591831.0 │ 249009.0 │   51.0 │
+└────────────┴──────────┴────────┘
+
+card sales, year on year
+┌──────────────────────┬────────────────────┐
+│         seg          │ oct1_dec16_yoy_pct │
+│       varchar        │       double       │
+├──────────────────────┼────────────────────┤
+│ NULL                 │               -2.6 │
+│ Mass                 │                1.9 │
+│ Affluent and Premier │              -13.1 │
+└──────────────────────┴────────────────────┘
+
+ring
+┌─────────┬──────────┐
+│ victims │   usd    │
+│  int64  │  double  │
+├─────────┼──────────┤
+│     379 │ 918732.0 │
+└─────────┴──────────┘
+

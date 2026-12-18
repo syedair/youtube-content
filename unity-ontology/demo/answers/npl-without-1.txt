@@ -1,0 +1,7 @@
+About **3.1% of loans by count** are nonperforming (3,702 of 120,106). By outstanding balance the share is also **3.1%**. I counted a loan as nonperforming if it is 90 or more days past due, or if its status is DEFAULT or CHARGED_OFF.
+
+- **Narrower definition:** Counting only DEFAULT and CHARGED_OFF loans gives 2,460 loans. That is **2.0% of loans by count** and **2.0% of balance**.
+- **Why the two differ:** 1,242 loans are still marked LATE but are already 90 to 120 days past due.
+- **Charged-off loans:** The 1,785 charged-off loans are included in both figures. They carry about $20.7M of outstanding balance. If you count only loans still on the books, the rate would be lower.
+
+The table covers personal and auto loans only, as of the latest position.

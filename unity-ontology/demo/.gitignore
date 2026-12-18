@@ -1,0 +1,5 @@
+.data-docker/
+staging/
+larkfield/
+larkfield.ttl
+__pycache__/

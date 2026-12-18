@@ -1,0 +1,18 @@
+**What happened:** Payment-scam cases went from about 80 a month (May to July) to 508 for August losses, and back to about 80 in September. About 330 of the August cases were one scam. The caller poses as our fraud team, spoofs our phone number, and tells the customer to move money to a "safe account". It ran from 2 Aug to 31 Aug. Gross losses on August payment-scam cases were about $1.24M, against roughly $0.2M a month before. Recoveries were low.
+
+**Following the money:**
+- **Collection accounts:** In the "safe account" cases, about 380 transfers totalling about $919K went to 23 of our own accounts. Each of the 23 now has a mule case.
+- **Hub account:** Those 23 accounts passed on about $854K, and nearly all of it went to a single account, LFG-201008880. It belongs to Bianca Okafor, a customer since 2021. Mule case 800011363 is already confirmed against this account.
+- **Exit:** From 3 to 30 Aug the hub sent 28 wires worth $828.8K to two external accounts in Norvania, which our AML country risk table rates HIGH. The wires were marked UNDER_REVIEW but completed. Our records stop at that point, so recovery depends on the receiving bank.
+- **Linked accounts:** The hub's wire device also signed in to 7 other customer accounts. Those 8 accounts sent 149 transfers worth about $1.1M between 3 and 30 Aug. All 8 are still open, though none has sent anything since December.
+- **Remaining funds:** The 23 collection accounts hold about $78K, and the hub holds about $7K.
+- **Smaller scams:** The rest of the August increase is smaller scams (romance, fake invoices, fake rentals) paid to outside banks. They are scattered and unconnected to the hub.
+
+**What we should do:**
+1. Freeze or restrict the hub account, the other 7 accounts on that device and the 23 collection accounts. Hold the roughly $85K still in them. Open mule cases on the 7 linked accounts, which have no case yet.
+2. Send a recall or SAR-style request through our correspondent bank for the Norvania wires, and file or update the SAR. I can't judge from this data how likely recovery is after 3 or more months.
+3. Add detection rules. One would flag a new inbound transfer from a customer who has no payment history with that account. Another would stop fast onward movement, such as many inbound instant transfers followed by a wire to a high-risk country within hours. Wires to HIGH-risk countries should be held for review, not just flagged.
+4. Run a customer warning on "we will never ask you to move money to a safe account", and add a call-back check for customers who report these calls.
+5. Review the dismissed cases. About 124 August scam cases were DISMISSED and many were closed because "the customer approved it themselves". Those customers may still be owed a refund.
+
+I haven't checked the 2026 mule-account cases for earlier warning signs on the hub account, which is worth doing.

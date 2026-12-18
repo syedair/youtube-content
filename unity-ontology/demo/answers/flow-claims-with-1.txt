@@ -1,0 +1,25 @@
+Yes. One repair shop stands out, and a few large reserves are worth a look.
+
+**1. Redline Collision in Houston (34 open auto claims, about $260.5K in reserves)**
+- Redline appears only in the adjuster notes, so the numbers alone wouldn't show it. It is named on open claims for crashes in St. Louis, Seattle, New York, Kansas City, Chicago, Denver, Boston and other cities. Under the SOP in the ontology, a shop far from the crash and repeated across unrelated claims is a warning sign.
+- Several of its notes carry further red flags:
+  - **400026782** (reserve $21.2K): no police report, and the customer pushed for a fast cash settlement. The crash was near Seattle.
+  - **400014010** (reserve $26.3K): St. Louis crash 19 days after the policy started. The note says "policy was new."
+  - **400012591, 400006982, 400010822**: photos show older damage than described.
+  - **400007962, 400017995, 400010590**: no police report and a fast-cash push.
+  - **400037055, 400008349, 400037609, 400017111**: the notes say the policy was new.
+- Claim **400000559** has the same no-police-report, fast-cash pattern but uses Precision Collision Center. It also happened 18 days after the policy started.
+
+**2. Largest open reserves**
+- The biggest ones are collisions at the usual shops, with reserves of $45K to $78K.
+  - **400035755** has a $78.3K reserve. The crash was 9 days after the policy started, and liability is still under review.
+  - **400006768** has a $64.4K reserve.
+  - **400005187** has a $63.8K reserve.
+  - **400019848** has a $61.6K reserve. The crash was 2 days after the policy started.
+- Nothing in their notes suggests fraud. I'd treat them as exposure to watch, not as suspect claims.
+
+**Caveats**
+- Warning signs are a reason to check, not proof.
+- I only scanned the notes for known flag phrases, so a flag worded differently would be missed.
+- I didn't run the formal fraud-referral check, which needs the bank-side fraud case links. I can run it on the Redline claims if you want.
+- The list above is only open claims on AUTO policies. Withdrawn claims are excluded because their reserves are never cleared.

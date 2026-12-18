@@ -1,0 +1,17 @@
+**Cause:** Rule R-117 ("Large online purchase") went live on 2026-09-14. It declines online purchases of $150 or more on Affluent and Premier accounts when the score is above 0.4. Nothing else explains the drop.
+
+**Evidence** (Oct 1–Dec 16, 2026 vs the same days of 2025, test customers excluded):
+- **Mass segment:** sales are up about 1.8%, and all its channels are flat or up.
+- **Affluent and Premier online:** sales are down $16.3M. Affluent online fell 22% ($47.8M to $37.4M) and Premier online fell 29% ($20.4M to $14.5M).
+- **Affluent and Premier overall:** sales are down $27.9M (13%). Online accounts for $16.3M of that. Chip and tap fell by smaller amounts, and I didn't investigate why.
+- **Customers vs spending:** buyer counts are only about 2–5% lower, so the same customers are spending less rather than leaving.
+- **Fraud declines:** they roughly doubled, from 38.7k in Oct–Nov 2025 to 56.9k in Oct–Nov 2026, with R-117 as the new source.
+
+**Cost so far:**
+- R-117 has declined about 35.5k purchases worth **$10.9M** this quarter ($7.3M Affluent, $3.6M Premier).
+- Across all its declines since go-live, 41,108 were later cleared as genuine. Only 628 (about 1.5%) were confirmed fraud, worth $0.25M.
+- That means about $12.6M of genuine purchases were blocked to stop about $0.25M of fraud.
+- The $27.9M year-on-year gap is larger than the blocked amount. Some of the extra loss is probably customers using other cards or not retrying, but I haven't confirmed that.
+- Support has taken 3,762 CARD_DECLINED cases since the rule launched. I didn't read the case text.
+
+**Recommendation:** Switch R-117 off or put it in monitor-only mode now. Then relaunch it with a higher score threshold (for example 0.7 or above) or a higher amount floor, or step the customer up with an SMS or app confirmation instead of declining. Fraud and Retail should review the relaunch together, and the card-declined cases should be read for customers worth contacting.

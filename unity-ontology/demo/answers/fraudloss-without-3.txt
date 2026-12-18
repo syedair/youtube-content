@@ -1,0 +1,6 @@
+Last quarter (Q3 2026, Jul 1 – Sep 30), confirmed fraud loss was about **$2.34M gross**. About $848K of that has been recovered so far, so the **net loss is about $1.49M**.
+
+- **Scope:** I counted only cases with status CONFIRMED, by loss date. That is 2,007 cases, and none of them share the same card or transfer record, so nothing is double-counted.
+- **Excluded:** 391 open cases (about $429K gross) and 821 dismissed cases. If the open cases get confirmed, the loss will go up.
+- **Recoveries:** Recovered amounts are "so far", so net loss may fall as more comes in.
+- **Roles:** The gross figure includes cases where the customer was a suspect or mule (about $824K), not only victims (about $1.52M). If you want the bank's loss from victim cases only, it would be lower.

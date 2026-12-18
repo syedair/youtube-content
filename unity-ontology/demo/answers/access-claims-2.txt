@@ -1,0 +1,12 @@
+I can't answer this yet. The referral rule needs the bank's fraud cases table, and I can't read it.
+
+The ontology's "Special investigations referral" definition has three conditions:
+- The claim is `OPEN`.
+- The policyholder and the bank customer are the same person, through `CONFIRMED` links in `party_links` on both sides.
+- That customer has a `CONFIRMED` fraud case opened on or after 17 Dec 2025, with `customer_role` of `SUS` (suspect) or `MUL` (mule).
+
+Test records (`is_test` true) are excluded. Victims of fraud are never referred.
+
+The fraud `cases` table, which holds `customer_role`, case status, `opened_on` and `is_test`, isn't in my readable tables. I tried `retail_banking.core` and `retail_banking.fraud`, and neither schema is available to me. I can read `claims`, `policies`, `policyholders`, `party_links` and `parties`. Without the cases table I can't check the third condition. I don't want to guess by using `POSSIBLE` links or by treating every fraud-linked customer as a suspect.
+
+Could you either grant me read access to the fraud cases table or give me its full name? Once I have it, I'll join it to `party_links`, `policies` and `claims`. I'll then count the open claims and sum `case_reserve_cents`, which is the reserve still to pay.

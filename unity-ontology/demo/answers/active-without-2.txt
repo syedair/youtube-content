@@ -1,0 +1,5 @@
+We have **527,547 active retail banking customers**. That's customers with status ACTIVE, excluding internal test records.
+
+- Counting the 820 test records would bring it to 528,367.
+- I left out 41,787 DORMANT and 29,742 CLOSED customers.
+- This covers retail bank customers only. I didn't count insurance policyholders, and I didn't deduplicate across the group, so someone who is both a bank customer and a policyholder isn't merged into one person.

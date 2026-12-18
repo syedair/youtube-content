@@ -1,0 +1,8 @@
+**39 open claims should go to special investigation, with $278,742.76 in case reserves.**
+
+I counted an open claim if its policyholder is the same person as a bank customer in a confirmed fraud case where the customer was the suspect or a mule. That covers first-party fraud and mule accounts.
+
+- **Matching:** I matched people only on CONFIRMED party links, which have a match score of 0.95 or higher. I left out the 36,280 POSSIBLE matches, which score 0.9 or lower. I also excluded internal test policyholders.
+- **Victims:** Bank fraud victims aren't counted, since they aren't a fraud risk on the insurance side.
+- **Open bank cases:** Claimants whose bank fraud cases are still open aren't counted either. That would add about 12 claims, with roughly $141k in reserves. Say so if you want them included.
+- **Reserve:** The figure is the adjuster's case reserve, meaning the estimate still to pay. It doesn't include amounts already paid.

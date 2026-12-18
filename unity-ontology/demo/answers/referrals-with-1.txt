@@ -1,0 +1,9 @@
+**39 open claims** should be referred for special investigation. The case reserves on them total **$278,742.76**.
+
+I used the "Special investigations referral" rule. A claim counts if all of these hold:
+- The claim is open.
+- The policyholder and the bank customer are the same person, through confirmed links on both the bank and insurance sides.
+- That customer has a confirmed fraud case as a suspect or money mule, opened on or after 2025-12-17.
+- Test records are excluded, and so are customers who were only fraud victims.
+
+"Reserved" is the adjuster's `case_reserve_cents`, which is the estimate still to pay. It doesn't include what has already been paid.

@@ -1,0 +1,7 @@
+active|investigator|How many active customers do we have right now?
+fraudloss|investigator|What was our fraud loss last quarter?
+lossratio|investigator|What is our auto insurance loss ratio so far this year?
+npl|investigator|What share of our loans is nonperforming?
+clv|investigator|What is our average customer lifetime value?
+blockrate|investigator|What is our fraud block rate so far this year?
+referrals|investigator|How many open insurance claims should we refer for special investigation because of bank fraud, and how much is reserved on them?

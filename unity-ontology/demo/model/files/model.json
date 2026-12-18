@@ -1,0 +1,30 @@
+{
+  "model": "card_fraud_score",
+  "kind": "logistic regression",
+  "trained_on": "online card purchases before 2026-10-01",
+  "tested_on": "online card purchases from 2026-10-01",
+  "intercept": -11.392893,
+  "weights": {
+    "log_amount": 0.394054,
+    "log_times_usual": 0.336192,
+    "is_night": 2.009238,
+    "payments_last_hour": -0.949986,
+    "merchant_category=CLOTHING": 10.274335,
+    "merchant_category=DINING": -2.713666,
+    "merchant_category=ELECTRONICS": 10.871046,
+    "merchant_category=GAS": -3.114522,
+    "merchant_category=GIFTS": 11.274064,
+    "merchant_category=GROCERY": -3.297875,
+    "merchant_category=HEALTH": -2.982617,
+    "merchant_category=TRANSPORT": -1.53795,
+    "merchant_category=TRAVEL": 9.78729,
+    "merchant_category=UTILITIES": -4.487034
+  },
+  "metrics": {
+    "tested_payments": 711816,
+    "tested_frauds": 1321,
+    "roc_auc": 0.935,
+    "fraud_found_in_top_1_percent": 0.295,
+    "fraud_share_of_top_1_percent": 0.055
+  }
+}

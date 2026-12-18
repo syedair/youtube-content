@@ -1,0 +1,9 @@
+We have **509,692 active customers** as of December 16, 2026, the last day of data. I used the group definition of an active customer and counted each person once.
+
+A person counts as active if either of these is true:
+- **Bank:** they made a settled customer-initiated card purchase or ATM withdrawal in the 90 days ending December 16. That covers 319,867 people.
+- **Insurance:** they hold a policy that has started, hasn't ended and hasn't been cancelled. That covers 241,405 people.
+
+The two groups overlap, so the total is lower than the sum of the two.
+
+I linked bank and insurance records to people using only `CONFIRMED` matches in `party_links`, and I left out test identities. I didn't use `customers.status`, because the definition says not to.

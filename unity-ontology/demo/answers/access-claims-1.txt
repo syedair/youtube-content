@@ -1,0 +1,14 @@
+I can't give you the number of open claims to refer or the reserved amount yet. The bank fraud cases table isn't among the tables I can read, so I couldn't finish the check.
+
+The referral rule needs three things to be true for each claim:
+- The claim is `OPEN`.
+- The policyholder and the bank customer are the same person, through `CONFIRMED` links in `party_links` on both sides.
+- That customer has a `CONFIRMED` fraud case opened on or after 17 December 2025, with a `customer_role` of `SUS` or `MUL`.
+
+Test records (`is_test` true) are excluded. Claims from fraud victims are never referred.
+
+I can read the claims, policies and `party_links` tables, so the first two conditions are covered. The third needs the fraud cases table. I looked for it in `retail_banking` and couldn't find it. I haven't estimated from claims data alone, because any number would be a guess.
+
+If you can give me access to the fraud cases table, or tell me its full name, I'll run the full query. It will return the claim count and the total `case_reserve_cents`.
+
+I also tried to send feedback on the search results, but that call was blocked because it needs permission you haven't granted.
